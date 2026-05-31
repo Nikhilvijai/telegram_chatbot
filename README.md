@@ -103,18 +103,6 @@ heyybot/
 | `OPENAI_API_KEY` | Your OpenAI API key |
 | `TELEGRAM_BOT` | Your Telegram bot token from BotFather |
 
-> ⚠️ Never commit your `.env` file. Add it to `.gitignore`.
-
----
-
-## 📝 .gitignore Recommendation
-
-```
-.env
-__pycache__/
-*.pyc
-```
-
 ---
 
 ## 🙌 Credits
